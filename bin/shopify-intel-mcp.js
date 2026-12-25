@@ -41,7 +41,7 @@ function decodeEntities(s) {
 }
 
 function metaContent(html, key) {
-  const re = new RegExp('<meta[^>]+(?:property|name)=["\\']' + key + '["\\'][^>]*>', 'i');
+  const re = new RegExp('<meta[^>]+(?:property|name)=["\']' + key + '["\'][^>]*>', 'i');
   const tag = (html.match(re) || [])[0] || '';
   const m = tag.match(/content=["']([^"']*)["']/i);
   return m ? decodeEntities(m[1]) : null;
