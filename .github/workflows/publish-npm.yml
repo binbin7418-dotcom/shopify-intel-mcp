@@ -15,6 +15,11 @@ jobs:
         with:
           node-version: '22'
           registry-url: 'https://registry.npmjs.org'
+      - name: Syntax and MCP smoke check
+        run: |
+          node --check bin/shopify-intel-mcp.js
+          printf '%s\n%s\n' '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05"}}' '{"jsonrpc":"2.0","id":2,"method":"tools/list"}' | timeout 10 node bin/shopify-intel-mcp.js | tee /tmp/out.jsonl
+          grep -q 'inspect_shopify_store' /tmp/out.jsonl
       - run: npm publish --access public --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
