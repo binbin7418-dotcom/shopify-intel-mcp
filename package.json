@@ -1,0 +1,15 @@
+{
+  "name": "shopify-intel-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.binbin7418-dotcom/shopify-intel-mcp",
+  "description": "Inspect Shopify stores: products, prices, theme and apps. MCP server, free remote, no key.",
+  "type": "commonjs",
+  "bin": { "shopify-intel-mcp": "bin/shopify-intel-mcp.js" },
+  "files": ["bin", "README.md", "LICENSE", "server.json", "glama.json"],
+  "keywords": ["mcp", "model-context-protocol", "shopify", "ecommerce", "store"],
+  "license": "MIT",
+  "author": "NewKwLab",
+  "homepage": "https://newkwlab.com/shopify-intel/mcp",
+  "repository": { "type": "git", "url": "git+https://github.com/binbin7418-dotcom/shopify-intel-mcp.git" },
+  "engines": { "node": ">=18" }
+}
