@@ -1,8 +1,8 @@
 {
   "name": "shopify-intel-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mcpName": "io.github.binbin7418-dotcom/shopify-intel-mcp",
-  "description": "Inspect Shopify stores: products, prices, theme and apps. MCP server, free remote, no key.",
+  "description": "Inspect Shopify stores: products, prices, theme and apps. MCP server, local implementation, no API key.",
   "type": "commonjs",
   "bin": { "shopify-intel-mcp": "bin/shopify-intel-mcp.js" },
   "files": ["bin", "README.md", "LICENSE", "server.json", "glama.json"],
