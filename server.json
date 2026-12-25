@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.binbin7418-dotcom/shopify-intel-mcp",
+  "title": "Shopify Intel",
+  "description": "Inspect Shopify stores: products, prices, theme and apps. MCP server, free remote, no key.",
+  "version": "1.0.0",
+  "websiteUrl": "https://newkwlab.com/shopify-intel/mcp",
+  "repository": { "url": "https://github.com/binbin7418-dotcom/shopify-intel-mcp", "source": "github" },
+  "packages": [{ "registryType": "npm", "identifier": "shopify-intel-mcp", "version": "1.0.0", "transport": { "type": "stdio" } }],
+  "remotes": [{ "type": "streamable-http", "url": "https://newkwlab.com/shopify-intel/mcp" }]
+}
