@@ -1,3 +1,5 @@
+> **Free Chrome Extension:** https://chromewebstore.google.com/detail/shopify-product-exporter/innpfdkhcoajoddbehlipcjjogfdhhfp · **$9 trial:** https://newkwlab.com/go/competitor-trial
+
 # shopify-intel-mcp
 
 Inspect Shopify stores: products, prices, theme and apps. MCP server, local implementation, no API key.
