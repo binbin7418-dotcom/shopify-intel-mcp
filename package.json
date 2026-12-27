@@ -1,6 +1,6 @@
 {
   "name": "shopify-intel-mcp",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "mcpName": "io.github.binbin7418-dotcom/shopify-intel-mcp",
   "description": "Inspect Shopify stores: products, prices, theme and apps. MCP server, local implementation, no API key.",
   "type": "commonjs",
